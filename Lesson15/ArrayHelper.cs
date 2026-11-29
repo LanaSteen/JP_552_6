@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Text;
 
 namespace Lesson15
@@ -7,6 +8,15 @@ namespace Lesson15
 	internal static class ArrayHelper
 	{
 		//Where
+
+
+		public static void Print<T>(this IList<T> coll)
+		{
+			foreach (var item in coll)
+			{
+				Console.WriteLine(item);
+			}
+		}
 
 
 		public static T[] CustomWhere<T>(this T[] arr, Predicate<T> logika)
