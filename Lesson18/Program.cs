@@ -6,10 +6,9 @@ namespace Lesson18
 	{
 		static void Main(string[] args)
 		{
-			// AdminMenu menu = new AdminMenu();
-			int[] num = [1, 2, 4, 5, 6, 8, 9];
+			AdminMenu menu = new AdminMenu();
 
-			//menu.ShowMenu();
+			menu.ShowMenu();
 
 
 

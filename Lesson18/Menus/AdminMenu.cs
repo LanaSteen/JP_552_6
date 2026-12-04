@@ -22,6 +22,7 @@ namespace Lesson18.Menus
 				Console.WriteLine("1. Show all");
 				Console.WriteLine("2. Add");
 				Console.WriteLine("3. Search");
+				Console.WriteLine("4. Update");
 				Console.WriteLine("0. Exit");
 
 				Console.WriteLine("Enter your choice: ");
@@ -44,7 +45,12 @@ namespace Lesson18.Menus
 						Search();
 						Console.ResetColor();
 						break;
-                     default: 
+					case "4":
+
+						UpdateCar();
+						break;
+
+					 default: 
 						Console.WriteLine("Invalid input try again");
 						break;
 
@@ -109,9 +115,6 @@ namespace Lesson18.Menus
 			}
 
 		}
-
-	
-	
 	
 	    private void AddCar()
 		{
@@ -130,13 +133,44 @@ namespace Lesson18.Menus
 
 			File.AppendAllLines(_path, [car.ToString()]);
 		}
-	
-	
-	
+
+		private void UpdateCar()
+		{
+			Console.WriteLine("Enter car brand");
+			string userenter = Console.ReadLine();
+
+			var cars = GetAllCars();
+
+			var cartoChage = cars.FirstOrDefault(x => x.Brand == userenter);
+			Console.WriteLine("Enter chaned proce");
+			cartoChage.Price = decimal.Parse(Console.ReadLine());
 
 
-	
-	
-	
+			var lines = cars.Select(x => x.ToString());
+
+			File.WriteAllLines(_path, lines);
+
+		}
+
+		private void DeleteCar()
+		{
+
+			Console.WriteLine("Enter car brand");
+			string userenter = Console.ReadLine();
+
+			List<Car> cars = GetAllCars();
+
+			var carToDelete = cars.FirstOrDefault(x => x.Brand == userenter);
+
+			cars.Remove(carToDelete);
+
+			var lines = cars.Select(x => x.ToString());
+			File.WriteAllLines(_path, lines);
+
+		}
+
+
+
+
 	}
 }
