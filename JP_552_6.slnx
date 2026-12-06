@@ -1,21 +1,27 @@
 <Solution>
   <Folder Name="/old/">
+    <Project Path="Lesson10/Lesson10.csproj" Id="ce7d1523-c9d9-44c3-8c52-224f99cf81d7" />
+    <Project Path="Lesson12/Lesson12.csproj" Id="e3a865bf-255c-40a1-ae23-ce16c61b0c2d" />
+    <Project Path="Lesson13/Lesson13.csproj" Id="afdc172f-079f-4d85-9b81-e2e34728e6dd" />
+    <Project Path="Lesson14/Lesson14.csproj" Id="a9c0fc9a-be5a-45f4-ba67-026b2a3faff5" />
+    <Project Path="Lesson15/Lesson15.csproj" Id="d96f59c5-24a0-4592-ad47-bf136a2ac6b4" />
+    <Project Path="Lesson16/Lesson16.csproj" Id="9b0e7cbf-ef26-4ddd-b4e4-32429fb01000" />
+    <Project Path="Lesson17/Lesson17.csproj" Id="eca9b7c3-b46d-46dd-a5ea-6e0f27c6f749" />
+    <Project Path="Lesson18/Lesson18.csproj" Id="8ade71de-e445-4b27-bf20-453c1db60b7b" />
     <Project Path="Lesson2/Lesson2.csproj" />
     <Project Path="Lesson3/Lesson3.csproj" Id="7967d25a-38a2-46d1-b948-d5c941dcfa31" />
     <Project Path="Lesson4/Lesson4.csproj" Id="86172dc1-8bb9-4800-a71c-af78749e6205" />
+    <Project Path="Lesson5/Lesson5.csproj" Id="41e73f54-df29-4ae5-adcc-8de804988a9c" />
+    <Project Path="Lesson6/Lesson6.csproj" Id="89b67799-3c3a-4aac-bac5-64cfee820d57" />
+    <Project Path="Lesson7/Lesson7.csproj" Id="f8fb2eb3-c86c-4e88-9139-6cb6497e7184" />
+    <Project Path="Lesson8/Lesson8.csproj" Id="09fbab9f-ccfe-4d17-895e-3e45dbcd7546" />
+    <Project Path="Lesson9/Lesson9.csproj" Id="e307f380-b8c8-4e46-8bf4-fb68b398a969" />
+    <Project Path="Lessons11/Lessons11.csproj" Id="33259afa-4e87-4c2e-8343-21075d449416" />
   </Folder>
-  <Project Path="Lesson10/Lesson10.csproj" Id="ce7d1523-c9d9-44c3-8c52-224f99cf81d7" />
-  <Project Path="Lesson12/Lesson12.csproj" Id="e3a865bf-255c-40a1-ae23-ce16c61b0c2d" />
-  <Project Path="Lesson13/Lesson13.csproj" Id="afdc172f-079f-4d85-9b81-e2e34728e6dd" />
-  <Project Path="Lesson14/Lesson14.csproj" Id="a9c0fc9a-be5a-45f4-ba67-026b2a3faff5" />
-  <Project Path="Lesson15/Lesson15.csproj" Id="d96f59c5-24a0-4592-ad47-bf136a2ac6b4" />
-  <Project Path="Lesson16/Lesson16.csproj" Id="9b0e7cbf-ef26-4ddd-b4e4-32429fb01000" />
-  <Project Path="Lesson17/Lesson17.csproj" Id="eca9b7c3-b46d-46dd-a5ea-6e0f27c6f749" />
-  <Project Path="Lesson18/Lesson18.csproj" Id="8ade71de-e445-4b27-bf20-453c1db60b7b" />
-  <Project Path="Lesson5/Lesson5.csproj" Id="41e73f54-df29-4ae5-adcc-8de804988a9c" />
-  <Project Path="Lesson6/Lesson6.csproj" Id="89b67799-3c3a-4aac-bac5-64cfee820d57" />
-  <Project Path="Lesson7/Lesson7.csproj" Id="f8fb2eb3-c86c-4e88-9139-6cb6497e7184" />
-  <Project Path="Lesson8/Lesson8.csproj" Id="09fbab9f-ccfe-4d17-895e-3e45dbcd7546" />
-  <Project Path="Lesson9/Lesson9.csproj" Id="e307f380-b8c8-4e46-8bf4-fb68b398a969" />
-  <Project Path="Lessons11/Lessons11.csproj" Id="33259afa-4e87-4c2e-8343-21075d449416" />
+  <Folder Name="/Project/">
+    <Project Path="Bank.Application/Bank.Application.csproj" Id="5cf6cb08-279a-4ad5-9e44-b2b26d83664b" />
+    <Project Path="Bank.Domain/Bank.Domain.csproj" Id="a9e5bd6d-8e44-46b7-ad8c-084af36eddc7" />
+    <Project Path="Bank.Infrastructure/Bank.Infrastructure.csproj" Id="a7f94d0e-6176-4beb-9968-13754566cfff" />
+    <Project Path="Bank.UI/Bank.UI.csproj" Id="a4e2fef6-47ed-4670-9890-a897e99133e4" />
+  </Folder>
 </Solution>

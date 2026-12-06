@@ -50,7 +50,11 @@ namespace Lesson18.Menus
 						UpdateCar();
 						break;
 
-					 default: 
+					case "5":
+						DeleteCar();
+						break;
+
+					default: 
 						Console.WriteLine("Invalid input try again");
 						break;
 
